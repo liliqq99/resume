@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>李泉清 - AI产品经理实习简历</title>
+  <meta name="robots" content="noindex">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:"Microsoft Yahei",Arial,sans-serif; }
+    body { background:#f5f7fa; padding:20px 10px; color:#333; line-height:1.5; }
+    p, li { text-align:justify; }
+    .resume-container { width:100%; max-width:850px; margin:0 auto; background:#fff; padding:20px 30px; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,.08); }
+
+    .header-section { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:25px; }
+    .header-left { flex:1; text-align:center; }
+    .header-left h1 { font-size:34px; font-weight:700; color:#2c3e50; margin-bottom:2px; }
+    .header-left .subhead { font-size:17px; font-weight:500; margin-bottom:2px; }
+    .header-left .contact-row { font-size:16px; color:#444; white-space:nowrap; }
+    .header-left .contact-row span { font-weight:600; }
+    .header-left .contact-row .separator { color:#ccc; margin:0 8px; }
+
+    .section-title { display:flex; align-items:center; margin:6px 0 4px; }
+    .title-box { background-color:#34495e; color:#fff; padding:3px 12px; font-size:17px; font-weight:600; letter-spacing:1px; border-radius:2px; }
+    .title-line { flex-grow:1; height:3px; background-color:#eee; margin-left:8px; }
+
+    .edu-item { display:flex; justify-content:space-between; align-items:center; font-size:17px; margin:4px 0 2px; flex-wrap:wrap; gap:6px; }
+    .edu-item span { color:#2c3e50; font-weight:500; }
+    .edu-detail { font-size:14px; color:#555; margin-top:1px; line-height:1.6; }
+
+    h3 { font-size:15px; color:#34495e; margin:10px 0 4px; font-weight:600; }
+    p { font-size:14px; margin:3px 0; color:#444; }
+    ul { padding-left:20px; margin:3px 0; }
+    li { font-size:14px; margin:4px 0; color:#444; line-height:1.5; }
+    strong { color:#2c3e50; font-weight:600; }
+
+    .project-header { display:flex; justify-content:space-between; align-items:center; margin:10px 0 4px; flex-wrap:wrap; gap:6px; }
+    .project-header h3 { margin:0; font-size:16px; }
+    .project-header .date { font-weight:600; color:#2c3e50; font-size:14px; }
+    .project-tag { display:inline-block; background:#2980b9; color:#fff; font-size:11px; padding:0 10px; border-radius:12px; margin-left:8px; vertical-align:middle; }
+    .project-tag-orange { display:inline-block; background:#e67e22; color:#fff; font-size:11px; padding:0 10px; border-radius:12px; margin-left:8px; vertical-align:middle; }
+
+    @media print {
+      @page { size:A4 portrait; margin:1.0cm; }
+      * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      p, li { text-align:justify; }
+      body { background:#fff; padding:0; font-size:13px; line-height:1.6; }
+      .resume-container { box-shadow:none; padding:15px 25px; width:100%; max-width:none; margin:0; }
+      .header-section { display:flex; justify-content:space-between; align-items:center; width:100%; gap:15px; margin-bottom:6px; }
+      .header-left { text-align:center; }
+      .header-left h1 { font-size:32px; }
+      .header-left .subhead { font-size:16px; }
+      .header-left .contact-row { font-size:16px; white-space:nowrap; }
+      .section-title { margin:5px 0 3px; }
+      .section-title .title-box { background-color:#34495e !important; color:#fff !important; font-size:15px; padding:2px 10px; letter-spacing:.5px; }
+      .section-title .title-line { height:2px; }
+      .edu-item { font-size:14px; flex-wrap:wrap; gap:6px; margin:3px 0; }
+      .edu-detail { font-size:13px; }
+      h3 { font-size:13px; margin:8px 0 3px; }
+      p { font-size:12px; margin:2px 0; }
+      li { font-size:12px; margin:3px 0; line-height:1.6; }
+      ul { padding-left:18px; margin:2px 0; }
+      * { page-break-inside:auto !important; }
+      h1,h2,h3,.section-title { page-break-inside:avoid !important; page-break-after:avoid !important; }
+      .project-header { margin:8px 0 3px !important; }
+      .project-header h3 { font-size:14px; }
+      .project-header .date { font-size:12px; }
+      .resume-container>* { margin-bottom:3px; }
+    }
+
+    @media (max-width:600px) {
+      .header-section { flex-direction:column; align-items:center; gap:12px; }
+      .header-left { text-align:center; }
+      .header-left .contact-row { white-space:normal; }
+      .edu-item { flex-direction:column; align-items:flex-start; gap:4px; }
+      .project-header { flex-direction:column; align-items:flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<nav style="background:#fff;border-bottom:1px solid #eee;margin-bottom:20px;border-radius:8px;max-width:850px;margin-left:auto;margin-right:auto;">
+  <div style="max-width:960px;margin:0 auto;padding:0 24px;display:flex;align-items:center;height:56px;gap:32px;">
+    <a href="index.html" style="font-weight:700;font-size:18px;color:#2c3e50;text-decoration:none;">作品集</a>
+    <a href="index.html" style="font-size:14px;color:#555;text-decoration:none;">首页</a>
+    <a href="projects.html" style="font-size:14px;color:#555;text-decoration:none;">项目</a>
+    <a href="skills.html" style="font-size:14px;color:#555;text-decoration:none;">技能</a>
+    <a href="timeline.html" style="font-size:14px;color:#555;text-decoration:none;">时间线</a>
+    <a href="resume.html" style="font-size:14px;color:#2c3e50;text-decoration:none;font-weight:600;">简历</a>
+  </div>
+</nav>
+
+<div class="resume-container">
+  <div class="header-section">
+    <div class="header-left">
+      <h1>李泉清</h1>
+      <div class="subhead">求职意向：AI产品经理实习生（可长期实习）</div>
+      <div class="contact-row">
+        <span>电话：</span>17875837873（微信同号）
+        <span class="separator">｜</span>
+        <span>邮箱：</span>1419857226@qq.com
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">
+    <div class="title-box">教育背景</div>
+    <div class="title-line"></div>
+  </div>
+  <div class="edu-item">
+    <span>2023.09 – 2027.06</span>
+    <span>梧州学院</span>
+    <span>软件工程（本科）</span>
+  </div>
+  <div class="edu-detail">
+    <div>核心课程：Agent实训、软件工程、软件需求工程、数据库原理、数据结构与算法、操作系统</div>
+    <div>在校荣誉：省级奖学金、校级三好学生、校级优秀学生 ｜ GPA：4.4/5（专业前5%）</div>
+  </div>
+
+  <div class="section-title">
+    <div class="title-box">我的技能</div>
+    <div class="title-line"></div>
+  </div>
+  <ul>
+    <li><strong>产品全流程能力</strong>：精通需求调研→PRD撰写→原型demo设计→需求评审→研发跟进→验收迭代的完整链路，具备独立负责单一业务模块的产品工作经验</li>
+    <li style="margin:6px 0;"><strong>AI产品方案与技术判断力</strong>：深入理解 RAG、Agent 等大模型核心技术原理，能独立完成 AI 产品技术方案调研与可行性评估；具备 Prompt 工程、工作流编排、多轮对话搭建的实操经验，能独立设计 AI 赋能功能模块</li>
+    <li style="margin:6px 0;"><strong>效果评估与数据驱动迭代</strong>：能独立搭建 AI 产品评估体系（Bad Case、Ragas），通过数据驱动 Prompt 与知识库持续迭代，形成发现→分析→修复→回测的优化闭环，注重效果与成本的平衡</li>
+    <li style="margin:6px 0;"><strong>用户体验与交互思维</strong>：善于从用户真实场景出发思考交互逻辑，关注 AI 产品的可用性与信任感，在多轮对话、信息溯源等 AI 交互设计上有实践经验</li>
+    <li style="margin:6px 0;"><strong>产品工具链与技术基础</strong>：熟练使用 Axure、墨刀、飞书等工具，掌握 Java/Python。善于使用 Claude、Cursor、Codex 等 AI 工具辅助产品工作，在敏捷开发中能快速迭代 PRD 和原型demo，注重沟通与交付效率</li>
+  </ul>
+
+  <div class="section-title">
+    <div class="title-box">项目经历</div>
+    <div class="title-line"></div>
+  </div>
+
+  <div class="project-header">
+    <h3>项目一：基于大模型的养老智能客服系统 <span class="project-tag-orange">AI Agent</span></h3>
+    <span class="date">2026.04 – 至今</span>
+  </div>
+  <p style="margin:0 0 4px;"><strong>项目背景</strong>：主导设计并落地养老平台 AI 智能客服模块，基于 Spring AI 构建企业级 RAG 知识库问答系统，支持政策咨询、健康问答、服务推荐、档案查询等场景。</p>
+  <p style="margin:0 0 4px;font-size:14px;color:#444;"><strong>我的产出</strong>：</p>
+  <ul style="margin:0 0 4px;">
+    <li><strong>搭建效果评估体系</strong>：为了客观衡量 AI 回答质量，根据业务场景构造了 100+ 典型测试用例作为评估基准，基于 Ragas + Bad Case 分类分析，形成发现→分析→修复→回测的优化闭环，<strong>系统化把控 AI 回答质量</strong></li>
+    <li><strong>落地RAG检索方案</strong>：发现政策咨询类问题对准确性要求高，对比不同检索策略后采用混合检索+重排序方案，提升了高频问题的首轮回答质量，<strong>构建高质量知识检索链路</strong></li>
+    <li><strong>制定成本控制策略</strong>：发现大量重复查询导致 Token 成本浪费，从技术方案评估与取舍出发，推动设计了 L1 精确匹配 + L2 语义缓存两级架构，拦截 50%+ 重复查询，在保证回答质量的同时<strong>使成本更可控</strong></li>
+    <li><strong>梳理功能边界与权限方案</strong>：在梳理业务功能时，运用业务抽象与模块化思维，识别出不同角色对数据访问权限的需求差异，从产品层面定义了 7 个核心 Skill 的功能边界和权限分级，<strong>保障了用户数据安全</strong></li>
+    <li><strong>打磨AI交互体验</strong>：针对老年用户操作能力有限、对 AI 交互信任度低的特点，采用流式对话与来源可追溯设计，让用户能直观理解回答依据，<strong>提升用户对 AI 回答的信任度</strong></li>
+    <li><strong>优化多轮对话体验</strong>：在测试中发现老年用户常因话题跳跃导致对话断裂，结合场景设计短期/工作/长期三层记忆架构。保障多轮对话中回答的准确性与信息连贯性，保障用户<strong>跨话题切换的使用流畅度</strong></li>
+  </ul>
+
+  <div class="project-header">
+    <h3>项目二：香港教育大学同伴互评智能教学Web系统 <span class="project-tag">AI应用</span></h3>
+    <span class="date">2025.03 – 2026.04</span>
+  </div>
+  <p style="margin:0 0 4px;"><strong>项目背景</strong>：香港教育大学合作项目，依托同伴互助学习理念，融合AI评价能力，打造面向师生群体的线上教学互评服务平台。</p>
+  <p style="margin:0 0 4px;font-size:14px;color:#444;"><strong>我的产出</strong>：</p>
+  <ul style="margin:0;">
+    <li><strong>接任并主导甲方需求对接</strong>：中后期接任项目产品负责人时，发现甲方需求描述存在模糊地带，通过主动输出方案原型与对方逐轮对齐，确保各阶段版本按计划推进，积累了<strong>跨文化需求沟通与模糊需求推进</strong>的经验</li>
+    <li><strong>规划同伴互评全流程</strong>：在规划互评流程时，需要同时满足教师批注和学生互评两类场景，独立设计了AI智能评价助手模块并明确了评分偏差率、评语有效性、参与度3个维度的数据展示逻辑，加深了对AI辅助教育场景的<strong>产品设计理解</strong></li>
+    <li><strong>打磨AI评价Prompt</strong>：针对教师批注、学生互评、在线答疑3类场景分别设计Prompt模板，发现通用模板在学生互评场景下输出过于笼统，调整为分维度评价格式后评价结果对学生更有参考价值，积累了<strong>Prompt调优和AI输出质量把控</strong>的实践经验</li>
+    <li><strong>全程跟进研发验收</strong>：测试阶段主动对照PRD进行功能核验，发现3处与设计预期不符的地方，推动研发在验收前完成修复，确保项目按期交付，提升了<strong>PRD核验能力和项目风险管控意识</strong></li>
+  </ul>
+
+  <div class="project-header">
+    <h3>项目三：本校智慧校园信息化建设项目 <span class="project-tag">企业级</span></h3>
+    <span class="date">2025.09 – 2026.05</span>
+  </div>
+  <p style="margin:0 0 4px;"><strong>项目背景</strong>：面向校内多职能部门打造数字化管理平台，解决线下办公流程繁琐、各部门数据不通、管理效率偏低等行业痛点，实现校园业务全流程线上化。</p>
+  <p style="margin:0 0 4px;font-size:14px;color:#444;"><strong>我的产出</strong>：</p>
+  <ul style="margin:0 0 4px;">
+    <li><strong>深入一线实地调研</strong>：走访校内5个主要业务部门时，发现各部门对审批流程的诉求差异较大，进一步分析后识别出线下盖章环节无法线上化才是核心堵点而非系统功能缺失，积累了从一线调研中<strong>定位真实需求</strong>的经验</li>
+    <li><strong>分级筛选需求并精简流程</strong>：面对大量零散需求，按"使用频次"和"影响范围"分级筛选，聚焦高频刚需场景优先落地，舍弃低频个性化需求使资源集中在核心流程上，学会了<strong>需求优先级评估和资源聚焦</strong>的决策方法</li>
+    <li><strong>输出高保真原型与PRD</strong>：独立完成教务管理、线上审批、数据可视化3大模块的Axure原型及PRD，审批模块拆解为4个子流程覆盖完整状态流转与权限控制，提升了复杂业务模块的<strong>原型设计和文档输出能力</strong></li>
+    <li><strong>全程跟进项目落地</strong>：组织需求评审拉通研发与测试对齐产品逻辑，中后期根据用户反馈推动2处交互细节调整，避免上线后操作路径不清晰的问题，积累了跨<strong>团队沟通和项目风险管控</strong>的经验</li>
+  </ul>
+
+  <div class="section-title">
+    <div class="title-box">自我评价</div>
+    <div class="title-line"></div>
+  </div>
+  <p style="text-indent:2em;">
+    软件工程背景，在校期间跟随导师参与多个实际项目，在真实协作环境中锻炼了团队协作与跨角色沟通能力。三段项目经历覆盖 AI Agent、AI 应用、企业级产品三种类型，从智能客服到教育互评再到数字化平台，积累了不同类型产品的设计方法论。习惯从一线调研中发现真实问题，善于将模糊需求转化为可落地的产品方案，同时能从用户视角定义产品价值。对 AI 产品有持续的学习热情和动手实践能力。时间充裕，可长期实习。</p>
+  <p><strong>其他荣誉</strong>：持有软件著作权证书，曾获计算机设计大赛省级三等奖，曾获蓝桥杯java赛道省级三等奖</p>
+</div>
+
+</body>
+</html>
